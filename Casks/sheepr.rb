@@ -1,6 +1,6 @@
 cask "sheepr" do
-  version "0.1.4"
-  sha256 "4522bd7cacba1ecd8d43f7f1a967fd0aad5908f8499ebf943c73d87fe9f4ceb6"
+  version "0.1.5"
+  sha256 "a69f7de521ac17b0e463e2852e41f933ecc2b1c19b7f4dfc10b8902baa322dac"
 
   url "https://github.com/lukaso/sheepr/releases/download/v#{version}/sheepr-macos-universal.tar.gz"
   name "Sheepr"
